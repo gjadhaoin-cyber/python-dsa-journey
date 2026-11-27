@@ -48,5 +48,71 @@ print("a=",a)
 print("b=",b)
 print("c=",c)
 
+#Q4. Shopping Bill
+#Store:
+# Product name,Product price,Quantity,Discount percentage,GST percentage
+#Calculate the final bill and display all details.
+
+product_name = "Laptop"
+price = 50000
+quantity = 2
+discount = 10
+gst = 18
+
+total = price * quantity
+discount_amount = total * discount / 100
+discounted_price = total - discount_amount
+
+gst_amount = discounted_price * gst / 100
+final_bill = discounted_price + gst_amount
+
+print("Product:", product_name)
+print("Price:", price)
+print("Quantity:", quantity)
+print("Total:", total)
+print("Discount:", discount_amount)
+print("GST:", gst_amount)
+print("Final Bill:", final_bill)
+
+
+# Q5: Data Type Investigation
+
+a = 10
+b = 10.0
+c = "10"
+d = True
+e = 10 + 5.5
+f = "Python" * 3
+
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))
+print(d, type(d))
+print(e, type(e))
+print(f, type(f))
+
+# Q6: Employee Profile
+
+employee_name = "Rahul"
+employee_id = 1001
+age = 25
+salary = 45000.50
+department = "Software Development"
+experience = 2.5
+is_permanent = True
+skills = ["Python", "Java", "SQL"]
+
+print("========== EMPLOYEE PROFILE ==========")
+print("Name:", employee_name)
+print("Employee ID:", employee_id)
+print("Age:", age)
+print("Salary:", salary)
+print("Department:", department)
+print("Experience:", experience, "years")
+print("Permanent Employee:", is_permanent)
+print("Skills:", skills)
+print("======================================")
+
+
 
 
